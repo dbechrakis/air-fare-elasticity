@@ -1,0 +1,50 @@
+{
+ "withdrawals": {
+  "meaning": "Routes Spirit left while it was still flying, first quarter of 2023 to first of 2026",
+  "outcome": {
+   "elasticity": -1.4586,
+   "se": 0.1571,
+   "low": -1.7665,
+   "high": -1.1507,
+   "rows": 75315,
+   "fare_change": 0.036,
+   "passenger_change": -0.0525,
+   "first_stage_t": 6.5327,
+   "treated": 633
+  },
+  "score": {
+   "fare_rose": true,
+   "nearer_to_shutdowns_than_to_price_only": true,
+   "passengers_in_interval": true,
+   "fare_in_interval": true
+  }
+ },
+ "2026Q2": {
+  "meaning": "All its routes of a year before, in the quarter it stopped (it flew one month of three)",
+  "outcome": {
+   "elasticity": -0.9914,
+   "se": 0.0997,
+   "low": -1.1869,
+   "high": -0.796,
+   "rows": 6470,
+   "fare_change": 0.0903,
+   "passenger_change": -0.0895,
+   "first_stage_t": 10.25,
+   "treated": 166
+  },
+  "score": {
+   "fare_rose": true,
+   "nearer_to_shutdowns_than_to_price_only": false,
+   "passengers_in_interval": true,
+   "fare_in_interval": true
+  }
+ },
+ "2026Q3": {
+  "meaning": "All its routes of a year before, first full quarter without it",
+  "status": "waiting for the data"
+ },
+ "2026Q4": {
+  "meaning": "All its routes of a year before, second full quarter without it",
+  "status": "waiting for the data"
+ }
+}

@@ -25,6 +25,8 @@ def rounded(value):
         return {k: rounded(v) for k, v in value.items()}
     if isinstance(value, (list, tuple)):
         return [rounded(v) for v in value]
+    if isinstance(value, np.bool_):
+        return bool(value)
     return round(float(value), 4) if isinstance(value, (float, np.floating)) else value
 
 
