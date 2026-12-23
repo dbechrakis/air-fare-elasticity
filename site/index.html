@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a dearer ticket does to a route</title>
+<meta name="description" content="How many passengers a US air route loses when its fare goes up, from 30 years of public data and the shutdown of Spirit Airlines.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="When Spirit stopped flying, its routes got 10% dearer">
+<meta property="og:description" content="How many passengers does a route lose when its fare goes up? Three honest methods, three answers, and a prediction that is still open.">
+<meta property="og:url" content="https://dbechrakis.github.io/air-fare-elasticity/">
+<meta property="og:image" content="https://dbechrakis.github.io/air-fare-elasticity/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band">
+  <h1>When Spirit stopped flying, its routes got <span id="h-fare"></span> dearer</h1>
+  <p class="lead">They also lost <strong id="h-pax"></strong> of their passengers, against other routes from the same cities. Spirit shut down on 2 May 2026. This page uses it, and 30 years of US fares, to ask what a higher fare does to a route.</p>
+  <p class="key"><span class="fare">Fare</span><span class="pax">Passengers</span></p>
+  <div id="path"></div>
+  <p class="note"><span id="routes"></span> routes on which Spirit was the largest or the cheapest airline early in 2026. Each quarter shows the difference from other routes that touch the same cities. In the last quarter Spirit still flew for one month of three. Passengers had moved by up to 6% before, so the jump in fares is the clearer signal.</p>
+</header>
+<main>
+  <section class="band" aria-labelledby="t-three">
+    <h2 id="t-three">One question, three answers</h2>
+    <p class="text">If the fare goes up 1%, how many percent of the passengers does the route lose? It depends on why the fare went up.</p>
+    <p class="key"><span class="then">1997 to 2019</span><span class="now">2023 to 2026</span></p>
+    <div id="methods"></div>
+    <p class="text" id="three-text"></p>
+    <p class="note">Dots are estimates and lines are 95% intervals. The intervals cover chance, not the choice of method, which matters more here.</p>
+  </section>
+
+  <section class="band tint" aria-labelledby="t-calc">
+    <h2 id="t-calc">What it means for a price</h2>
+    <label class="slide" for="change">Fare change <output id="change-out" for="change"></output></label>
+    <input type="range" id="change" min="-20" max="20" step="1" value="5">
+    <div class="scroll" tabindex="0" role="region" aria-label="Effect of the fare change"><table id="calc"></table></div>
+    <p class="reading" id="calc-text" role="status"></p>
+    <p class="note">For a whole route, one year on, at the 2023 to 2026 numbers. It is not the answer for one airline or one travel agency. Their customers can switch to a competitor, so they lose more.</p>
+  </section>
+
+  <section class="band" aria-labelledby="t-past">
+    <h2 id="t-past">Low-cost airlines that shut down before</h2>
+    <p class="text">Five earlier shutdowns agree with each other. Spirit does not agree with them: its routes lost fewer passengers for each percent on the fare.</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Airline shutdowns"><table id="events"></table></div>
+    <p class="note">Changes over the year after the shutdown, or in the quarter of it for Spirit. A route counts once for each quarter.</p>
+  </section>
+
+  <section class="band tint" aria-labelledby="t-pred">
+    <h2 id="t-pred">Predictions, written first</h2>
+    <p class="text" id="pred-text"></p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Predictions"><table id="preds"></table></div>
+    <p class="note">The rules are in <a href="https://github.com/dbechrakis/air-fare-elasticity/blob/main/PREDICTIONS.md">PREDICTIONS.md</a>, pushed before the scoring code ran for the first time.</p>
+  </section>
+
+  <section class="band dark" aria-labelledby="t-how">
+    <h2 id="t-how">How the numbers are made</h2>
+    <ol class="steps">
+      <li><strong>Data</strong> Average fares and passengers for every US city pair with at least 10 passengers a day, from the Department of Transportation. 676,572 rows since 1996.</li>
+      <li><strong>Compare</strong> Each route with itself a year before, and with other routes that touch the same cities in the same quarter.</li>
+      <li><strong>Isolate</strong> Only fare changes that did not start on the route: an airline's fares elsewhere, a low-cost airline arriving, one shutting down.</li>
+      <li><strong>Check</strong> GitHub recomputes every number on each change, and looks for the next quarter each week.</li>
+    </ol>
+    <p><a class="button" href="https://github.com/dbechrakis/air-fare-elasticity">Code and write-up on GitHub</a></p>
+  </section>
+</main>
+<footer class="band"><p>Fares in constant dollars. Data: US Department of Transportation, Bureau of Labor Statistics. By <a href="https://github.com/dbechrakis">Dimitris Bechrakis</a>.</p></footer>
+<div id="tip" role="status" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

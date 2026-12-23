@@ -43,3 +43,19 @@ The intervals are for one new event, at 90%. They come from the four past shutdo
 ## Not allowed after the read
 
 Changing the routes, the windows, the comparison or the rules. If a bug is found, the numbers before and after the fix are both reported here.
+
+---
+
+# Scores
+
+Added after the first run, on the same day. Everything above this line is as it was pushed.
+
+| | Outcome | |
+|---|---|---|
+| A1 | Fare change +0.036 | Passed |
+| A2 | Elasticity -1.46, interval -1.77 to -1.15 | Passed |
+| B1 | Fare change +0.090 | Passed |
+| B2 | Elasticity -0.99, interval -1.19 to -0.80 | **Failed** |
+| C, D | Not published yet | Open |
+
+The interval of A2 crosses the midpoint, so that pass is not a clear one. The first run stopped with an error while saving, before it showed any number. The fix turned a NumPy true or false into a plain one and changed no calculation.

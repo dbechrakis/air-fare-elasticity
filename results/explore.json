@@ -1,0 +1,554 @@
+{
+ "periods": {
+  "1997 to 2003": {
+   "plain": {
+    "elasticity": -0.7837,
+    "se": 0.0094,
+    "low": -0.8021,
+    "high": -0.7653,
+    "rows": 137480
+   },
+   "network": {
+    "elasticity": -0.6014,
+    "se": 0.0821,
+    "low": -0.7623,
+    "high": -0.4405,
+    "rows": 127872,
+    "fare_change": 0.4652,
+    "passenger_change": -0.2798,
+    "first_stage_t": 20.1613,
+    "treated": null
+   },
+   "entry": {
+    "elasticity": -1.985,
+    "se": 0.0954,
+    "low": -2.172,
+    "high": -1.7979,
+    "rows": 137480,
+    "fare_change": -0.0556,
+    "passenger_change": 0.1103,
+    "first_stage_t": -15.2602,
+    "treated": 5346
+   }
+  },
+  "2004 to 2009": {
+   "plain": {
+    "elasticity": -0.9232,
+    "se": 0.0141,
+    "low": -0.9509,
+    "high": -0.8956,
+    "rows": 120858
+   },
+   "network": {
+    "elasticity": -0.5461,
+    "se": 0.0818,
+    "low": -0.7065,
+    "high": -0.3857,
+    "rows": 114224,
+    "fare_change": 0.4713,
+    "passenger_change": -0.2574,
+    "first_stage_t": 18.0791,
+    "treated": null
+   },
+   "entry": {
+    "elasticity": -1.9213,
+    "se": 0.088,
+    "low": -2.0937,
+    "high": -1.7489,
+    "rows": 120858,
+    "fare_change": -0.0462,
+    "passenger_change": 0.0887,
+    "first_stage_t": -14.9892,
+    "treated": 7976
+   }
+  },
+  "2010 to 2019": {
+   "plain": {
+    "elasticity": -0.9666,
+    "se": 0.011,
+    "low": -0.9883,
+    "high": -0.945,
+    "rows": 210702
+   },
+   "network": {
+    "elasticity": -0.764,
+    "se": 0.0639,
+    "low": -0.8893,
+    "high": -0.6388,
+    "rows": 197264,
+    "fare_change": 0.5316,
+    "passenger_change": -0.4062,
+    "first_stage_t": 21.2486,
+    "treated": null
+   },
+   "entry": {
+    "elasticity": -1.9124,
+    "se": 0.0628,
+    "low": -2.0355,
+    "high": -1.7893,
+    "rows": 210702,
+    "fare_change": -0.041,
+    "passenger_change": 0.0784,
+    "first_stage_t": -16.1017,
+    "treated": 11347
+   }
+  },
+  "2023 to 2026": {
+   "plain": {
+    "elasticity": -0.8685,
+    "se": 0.0141,
+    "low": -0.8962,
+    "high": -0.8408,
+    "rows": 81785
+   },
+   "network": {
+    "elasticity": -0.2974,
+    "se": 0.0474,
+    "low": -0.3903,
+    "high": -0.2044,
+    "rows": 78017,
+    "fare_change": 0.7747,
+    "passenger_change": -0.2304,
+    "first_stage_t": 33.1472,
+    "treated": null
+   },
+   "entry": {
+    "elasticity": -1.5095,
+    "se": 0.0657,
+    "low": -1.6382,
+    "high": -1.3807,
+    "rows": 81785,
+    "fare_change": -0.0549,
+    "passenger_change": 0.0829,
+    "first_stage_t": -13.1234,
+    "treated": 3510
+   }
+  }
+ },
+ "bands": {
+  "under 500 miles": {
+   "plain": {
+    "elasticity": -0.789,
+    "se": 0.0179,
+    "low": -0.824,
+    "high": -0.754,
+    "rows": 85153
+   },
+   "network": {
+    "elasticity": -0.9867,
+    "se": 0.1208,
+    "low": -1.2235,
+    "high": -0.75,
+    "rows": 77840,
+    "fare_change": 0.5294,
+    "passenger_change": -0.5224,
+    "first_stage_t": 12.0673,
+    "treated": null
+   },
+   "entry": {
+    "elasticity": -1.3645,
+    "se": 0.073,
+    "low": -1.5076,
+    "high": -1.2213,
+    "rows": 85153,
+    "fare_change": -0.1114,
+    "passenger_change": 0.152,
+    "first_stage_t": -12.8788,
+    "treated": 2698
+   },
+   "shutdown": {
+    "elasticity": -1.935,
+    "se": 0.3035,
+    "low": -2.5299,
+    "high": -1.3401,
+    "rows": 85153,
+    "fare_change": 0.1186,
+    "passenger_change": -0.2295,
+    "first_stage_t": 4.3848,
+    "treated": 168
+   }
+  },
+  "500 to 1,000 miles": {
+   "plain": {
+    "elasticity": -0.9441,
+    "se": 0.012,
+    "low": -0.9677,
+    "high": -0.9206,
+    "rows": 177694
+   },
+   "network": {
+    "elasticity": -0.7501,
+    "se": 0.1412,
+    "low": -1.0268,
+    "high": -0.4733,
+    "rows": 168721,
+    "fare_change": 0.2942,
+    "passenger_change": -0.2207,
+    "first_stage_t": 10.5806,
+    "treated": null
+   },
+   "entry": {
+    "elasticity": -1.8649,
+    "se": 0.0655,
+    "low": -1.9933,
+    "high": -1.7366,
+    "rows": 177694,
+    "fare_change": -0.0547,
+    "passenger_change": 0.1021,
+    "first_stage_t": -17.1984,
+    "treated": 8908
+   },
+   "shutdown": {
+    "elasticity": -2.0274,
+    "se": 0.1769,
+    "low": -2.3741,
+    "high": -1.6808,
+    "rows": 177694,
+    "fare_change": 0.1071,
+    "passenger_change": -0.2172,
+    "first_stage_t": 8.4776,
+    "treated": 330
+   }
+  },
+  "1,000 to 1,600 miles": {
+   "plain": {
+    "elasticity": -0.9867,
+    "se": 0.014,
+    "low": -1.0141,
+    "high": -0.9592,
+    "rows": 117115
+   },
+   "network": {
+    "elasticity": -0.2256,
+    "se": 0.4053,
+    "low": -1.02,
+    "high": 0.5689,
+    "rows": 108853,
+    "fare_change": 0.1601,
+    "passenger_change": -0.0361,
+    "first_stage_t": 4.1243,
+    "treated": null
+   },
+   "entry": {
+    "elasticity": -2.4373,
+    "se": 0.1137,
+    "low": -2.6601,
+    "high": -2.2144,
+    "rows": 117115,
+    "fare_change": -0.0317,
+    "passenger_change": 0.0772,
+    "first_stage_t": -11.549,
+    "treated": 7397
+   },
+   "shutdown": {
+    "elasticity": -2.19,
+    "se": 0.4552,
+    "low": -3.0821,
+    "high": -1.2978,
+    "rows": 117115,
+    "fare_change": 0.0698,
+    "passenger_change": -0.1529,
+    "first_stage_t": 3.7918,
+    "treated": 75
+   }
+  },
+  "over 1,600 miles": {
+   "plain": {
+    "elasticity": -0.8355,
+    "se": 0.0165,
+    "low": -0.8678,
+    "high": -0.8032,
+    "rows": 89078
+   },
+   "network": {
+    "elasticity": 1.0886,
+    "se": 2.2076,
+    "low": -3.2383,
+    "high": 5.4154,
+    "rows": 83946,
+    "fare_change": 0.0505,
+    "passenger_change": 0.055,
+    "first_stage_t": 1.1352,
+    "treated": null
+   },
+   "entry": {
+    "elasticity": -5.4809,
+    "se": 1.7155,
+    "low": -8.8433,
+    "high": -2.1185,
+    "rows": 89078,
+    "fare_change": -0.0047,
+    "passenger_change": 0.0258,
+    "first_stage_t": -2.5176,
+    "treated": 5666
+   },
+   "shutdown": {
+    "elasticity": -2.442,
+    "se": 0.5876,
+    "low": -3.5937,
+    "high": -1.2904,
+    "rows": 89078,
+    "fare_change": 0.0576,
+    "passenger_change": -0.1407,
+    "first_stage_t": 2.6894,
+    "treated": 42
+   }
+  }
+ },
+ "spirit_by_quarter": [
+  {
+   "quarter": "2023Q1",
+   "elasticity": 2.1815,
+   "se": 2.2747,
+   "low": -2.2769,
+   "high": 6.64,
+   "rows": 5128,
+   "fare_change": -0.016,
+   "passenger_change": -0.0349,
+   "first_stage_t": -1.4497,
+   "treated": 133
+  },
+  {
+   "quarter": "2023Q2",
+   "elasticity": -5.8693,
+   "se": 6.1195,
+   "low": -17.8634,
+   "high": 6.1249,
+   "rows": 5661,
+   "fare_change": 0.0082,
+   "passenger_change": -0.0484,
+   "first_stage_t": 0.8397,
+   "treated": 146
+  },
+  {
+   "quarter": "2023Q3",
+   "elasticity": -3.4072,
+   "se": 1.8908,
+   "low": -7.1132,
+   "high": 0.2989,
+   "rows": 5717,
+   "fare_change": 0.0148,
+   "passenger_change": -0.0504,
+   "first_stage_t": 1.4538,
+   "treated": 149
+  },
+  {
+   "quarter": "2023Q4",
+   "elasticity": -1.1207,
+   "se": 0.418,
+   "low": -1.94,
+   "high": -0.3014,
+   "rows": 5525,
+   "fare_change": 0.025,
+   "passenger_change": -0.028,
+   "first_stage_t": 2.6627,
+   "treated": 147
+  },
+  {
+   "quarter": "2024Q1",
+   "elasticity": -1.2844,
+   "se": 0.4136,
+   "low": -2.095,
+   "high": -0.4737,
+   "rows": 5363,
+   "fare_change": 0.0256,
+   "passenger_change": -0.0329,
+   "first_stage_t": 2.7094,
+   "treated": 150
+  },
+  {
+   "quarter": "2024Q2",
+   "elasticity": -1.7325,
+   "se": 0.3958,
+   "low": -2.5082,
+   "high": -0.9568,
+   "rows": 5897,
+   "fare_change": 0.0278,
+   "passenger_change": -0.0481,
+   "first_stage_t": 3.598,
+   "treated": 170
+  },
+  {
+   "quarter": "2024Q3",
+   "elasticity": -2.4974,
+   "se": 1.4911,
+   "low": -5.42,
+   "high": 0.4252,
+   "rows": 6027,
+   "fare_change": 0.0115,
+   "passenger_change": -0.0288,
+   "first_stage_t": 1.3073,
+   "treated": 153
+  },
+  {
+   "quarter": "2024Q4",
+   "elasticity": -3.0278,
+   "se": 2.3012,
+   "low": -7.5382,
+   "high": 1.4826,
+   "rows": 5829,
+   "fare_change": 0.0082,
+   "passenger_change": -0.0247,
+   "first_stage_t": 1.0141,
+   "treated": 167
+  },
+  {
+   "quarter": "2025Q1",
+   "elasticity": -3.4112,
+   "se": 2.5438,
+   "low": -8.397,
+   "high": 1.5746,
+   "rows": 5580,
+   "fare_change": 0.0105,
+   "passenger_change": -0.0357,
+   "first_stage_t": 1.1202,
+   "treated": 156
+  },
+  {
+   "quarter": "2025Q2",
+   "elasticity": -7.8055,
+   "se": 27.8384,
+   "low": -62.3689,
+   "high": 46.7578,
+   "rows": 6202,
+   "fare_change": 0.0021,
+   "passenger_change": -0.0163,
+   "first_stage_t": 0.2532,
+   "treated": 161
+  },
+  {
+   "quarter": "2025Q3",
+   "elasticity": -2.3136,
+   "se": 1.5712,
+   "low": -5.3932,
+   "high": 0.7659,
+   "rows": 6403,
+   "fare_change": 0.01,
+   "passenger_change": -0.0232,
+   "first_stage_t": 1.1394,
+   "treated": 181
+  },
+  {
+   "quarter": "2025Q4",
+   "elasticity": -1.0854,
+   "se": 0.489,
+   "low": -2.0438,
+   "high": -0.127,
+   "rows": 6157,
+   "fare_change": 0.0176,
+   "passenger_change": -0.0191,
+   "first_stage_t": 2.0476,
+   "treated": 159
+  },
+  {
+   "quarter": "2026Q1",
+   "elasticity": -0.7966,
+   "se": 0.2626,
+   "low": -1.3112,
+   "high": -0.2819,
+   "rows": 5826,
+   "fare_change": 0.0401,
+   "passenger_change": -0.0319,
+   "first_stage_t": 4.1682,
+   "treated": 141
+  },
+  {
+   "quarter": "2026Q2",
+   "elasticity": -0.9914,
+   "se": 0.0997,
+   "low": -1.1869,
+   "high": -0.796,
+   "rows": 6470,
+   "fare_change": 0.0903,
+   "passenger_change": -0.0895,
+   "first_stage_t": 10.25,
+   "treated": 166
+  }
+ ],
+ "routes_still_flown_in_2026Q1": [
+  {
+   "quarter": "2023Q1",
+   "fare": -0.0111,
+   "passengers": -0.0061,
+   "routes": 91
+  },
+  {
+   "quarter": "2023Q2",
+   "fare": -0.0335,
+   "passengers": 0.0547,
+   "routes": 91
+  },
+  {
+   "quarter": "2023Q3",
+   "fare": -0.0218,
+   "passengers": 0.0575,
+   "routes": 91
+  },
+  {
+   "quarter": "2023Q4",
+   "fare": -0.0028,
+   "passengers": 0.0136,
+   "routes": 91
+  },
+  {
+   "quarter": "2024Q1",
+   "fare": 0.0168,
+   "passengers": -0.0366,
+   "routes": 91
+  },
+  {
+   "quarter": "2024Q2",
+   "fare": -0.0027,
+   "passengers": 0.0054,
+   "routes": 91
+  },
+  {
+   "quarter": "2024Q3",
+   "fare": -0.006,
+   "passengers": 0.0356,
+   "routes": 91
+  },
+  {
+   "quarter": "2024Q4",
+   "fare": -0.0074,
+   "passengers": 0.0093,
+   "routes": 91
+  },
+  {
+   "quarter": "2025Q1",
+   "fare": 0.0172,
+   "passengers": -0.0566,
+   "routes": 91
+  },
+  {
+   "quarter": "2025Q2",
+   "fare": 0.005,
+   "passengers": 0.0014,
+   "routes": 91
+  },
+  {
+   "quarter": "2025Q3",
+   "fare": -0.0079,
+   "passengers": 0.0289,
+   "routes": 91
+  },
+  {
+   "quarter": "2025Q4",
+   "fare": -0.0009,
+   "passengers": 0.0059,
+   "routes": 91
+  },
+  {
+   "quarter": "2026Q1",
+   "fare": 0.003,
+   "passengers": -0.0259,
+   "routes": 91
+  },
+  {
+   "quarter": "2026Q2",
+   "fare": 0.096,
+   "passengers": -0.0701,
+   "routes": 91
+  }
+ ]
+}
