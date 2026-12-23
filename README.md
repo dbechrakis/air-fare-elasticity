@@ -66,4 +66,4 @@ Add `--check` to the first three to compare with the committed results instead o
 
 [Missed-connection pricing](https://github.com/dbechrakis/missed-connection-pricing) asks what a travel agency should charge for a risk. This project asks how travellers react to a price.
 
-[MIT licence](LICENSE).
+Built by [Dimitris Bechrakis](https://github.com/dbechrakis) · [MIT licence](LICENSE)
