@@ -1,0 +1,161 @@
+{
+ "methods": {
+  "plain": {
+   "elasticity": -0.8931,
+   "se": 0.0077,
+   "low": -0.9083,
+   "high": -0.878,
+   "rows": 469040
+  },
+  "network": {
+   "elasticity": -0.629,
+   "se": 0.0465,
+   "low": -0.7202,
+   "high": -0.5378,
+   "rows": 439360,
+   "fare_change": 0.4861,
+   "passenger_change": -0.3057,
+   "first_stage_t": 31.2845,
+   "treated": null
+  },
+  "entry": {
+   "elasticity": -1.9346,
+   "se": 0.0488,
+   "low": -2.0301,
+   "high": -1.839,
+   "rows": 469040,
+   "fare_change": -0.0458,
+   "passenger_change": 0.0887,
+   "first_stage_t": -24.2188,
+   "treated": 24669
+  },
+  "shutdown": {
+   "elasticity": -1.9884,
+   "se": 0.1344,
+   "low": -2.2518,
+   "high": -1.725,
+   "rows": 469040,
+   "fare_change": 0.1071,
+   "passenger_change": -0.213,
+   "first_stage_t": 11.3679,
+   "treated": 615
+  }
+ },
+ "routes_with_50_passengers_a_day": {
+  "plain": {
+   "elasticity": -1.0012,
+   "se": 0.011,
+   "low": -1.0227,
+   "high": -0.9796,
+   "rows": 193775
+  },
+  "network": {
+   "elasticity": -0.7068,
+   "se": 0.0606,
+   "low": -0.8256,
+   "high": -0.5879,
+   "rows": 175936,
+   "fare_change": 0.4984,
+   "passenger_change": -0.3523,
+   "first_stage_t": 21.1804,
+   "treated": null
+  },
+  "entry": {
+   "elasticity": -1.5512,
+   "se": 0.0679,
+   "low": -1.6842,
+   "high": -1.4181,
+   "rows": 193775,
+   "fare_change": -0.0319,
+   "passenger_change": 0.0495,
+   "first_stage_t": -14.8101,
+   "treated": 14903
+  },
+  "shutdown": {
+   "elasticity": -1.9293,
+   "se": 0.1691,
+   "low": -2.2607,
+   "high": -1.5979,
+   "rows": 193775,
+   "fare_change": 0.0961,
+   "passenger_change": -0.1855,
+   "first_stage_t": 9.1316,
+   "treated": 447
+  }
+ },
+ "shutdowns": {
+  "WV": {
+   "elasticity": -1.7706,
+   "se": 0.2155,
+   "low": -2.1929,
+   "high": -1.3483,
+   "rows": 19131,
+   "fare_change": 0.1808,
+   "passenger_change": -0.3201,
+   "first_stage_t": 5.9629,
+   "treated": 73
+  },
+  "W7": {
+   "elasticity": -1.856,
+   "se": 0.1991,
+   "low": -2.2463,
+   "high": -1.4657,
+   "rows": 19759,
+   "fare_change": 0.1458,
+   "passenger_change": -0.2706,
+   "first_stage_t": 9.0223,
+   "treated": 138
+  },
+  "NJ": {
+   "elasticity": -1.8838,
+   "se": 0.3995,
+   "low": -2.6669,
+   "high": -1.1007,
+   "rows": 19242,
+   "fare_change": 0.0787,
+   "passenger_change": -0.1482,
+   "first_stage_t": 2.9865,
+   "treated": 70
+  },
+  "DH": {
+   "elasticity": -2.216,
+   "se": 0.2866,
+   "low": -2.7777,
+   "high": -1.6543,
+   "rows": 20503,
+   "fare_change": 0.0766,
+   "passenger_change": -0.1697,
+   "first_stage_t": 6.031,
+   "treated": 327
+  },
+  "SX": {
+   "elasticity": -2.3556,
+   "se": 0.275,
+   "low": -2.8946,
+   "high": -1.8166,
+   "rows": 19871,
+   "fare_change": 0.2447,
+   "passenger_change": -0.5764,
+   "first_stage_t": 3.6817,
+   "treated": 7
+  }
+ },
+ "next_shutdown": {
+  "events_used": 4,
+  "fare_change": {
+   "mean": 0.1205,
+   "low": -0.023,
+   "high": 0.2639
+  },
+  "passenger_change": {
+   "mean": -0.2272,
+   "low": -0.4536,
+   "high": -0.0007
+  },
+  "elasticity": {
+   "mean": -1.9316,
+   "low": -2.7133,
+   "high": -1.1498
+  }
+ }
+}

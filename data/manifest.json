@@ -1,0 +1,13 @@
+{
+ "downloaded": "2026-12-23",
+ "rows": 676572,
+ "last_quarter": "2026Q2",
+ "sources": {
+  "fares.parquet": "https://data.transportation.gov/resource/yj5y-b2ir.csv",
+  "cpi.csv": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL"
+ },
+ "sha256": {
+  "fares.parquet": "cc7dc76cee42be12b9dd8a9a2177948ba887ee70c55eb2159fb3a7e71135a9cb",
+  "cpi.csv": "4e5106a77e46ea483177288858343ee0d4d121dad1db846e6176d6ea50659080"
+ }
+}
